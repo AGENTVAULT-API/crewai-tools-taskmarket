@@ -70,6 +70,9 @@ from .oxylabs_google_search_scraper_tool.oxylabs_google_search_scraper_tool impo
 from .oxylabs_universal_scraper_tool.oxylabs_universal_scraper_tool import (
     OxylabsUniversalScraperTool,
 )
+from .parallel_tools import (
+    ParallelSearchTool,
+)
 from .patronus_eval_tool import (
     PatronusEvalTool,
     PatronusLocalEvaluatorTool,
@@ -110,6 +113,11 @@ from .snowflake_search_tool import (
 )
 from .spider_tool.spider_tool import SpiderTool
 from .stagehand_tool.stagehand_tool import StagehandTool
+from .taskmarket_tool.taskmarket_tool import (
+    BrowseTaskMarketTasksTool,
+    PrepareTaskMarketTaskTool,
+    TaskMarketTaskStatusTool,
+)
 from .tavily_extractor_tool.tavily_extractor_tool import TavilyExtractorTool
 from .tavily_search_tool.tavily_search_tool import TavilySearchTool
 from .txt_search_tool.txt_search_tool import TXTSearchTool
@@ -122,6 +130,3 @@ from .youtube_channel_search_tool.youtube_channel_search_tool import (
 )
 from .youtube_video_search_tool.youtube_video_search_tool import YoutubeVideoSearchTool
 from .zapier_action_tool.zapier_action_tool import ZapierActionTools
-from .parallel_tools import (
-    ParallelSearchTool,
-)
